@@ -1,0 +1,9 @@
+CMakeFiles/
+POC/
+.vscode/
+*.cmake
+CMakeCache.txt
+Makefile
+my_program
+*.a
+src/file.cpp
