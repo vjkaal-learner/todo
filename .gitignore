@@ -7,3 +7,4 @@ Makefile
 my_program
 *.a
 src/file.cpp
+src/main
